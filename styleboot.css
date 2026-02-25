@@ -1,0 +1,242 @@
+.navbar-nav{
+    list-style: none;
+    padding-left: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+/*----about----*/
+
+.btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+    color: red;
+}
+
+
+/*-----marquee----*/
+
+
+.marquee-track{
+    gap: 25px;
+    width: max-content;
+}
+
+.track-left{
+    animation: scroll-left 35s linear infinite;
+}
+.track-right{
+    animation: scroll-right 35s linear infinite;
+}
+.marquee-track:hover{
+    animation-play-state: paused;
+}
+.marquee-img {
+    height: 250px;
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    flex-shrink: 0;
+   
+}
+.marquee-img:hover{
+    transform: scale(1.1);
+    z-index:2;
+}
+
+@keyframes scroll-left {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scroll-right {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.carousel-inner {
+    height: 350px;
+}
+.carousel-inner img{
+    height:350px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.feature-title{
+    font-size: 32px;
+    font-weight: 800;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 15px;
+}
+.feature-title button{
+    font-size:inherit;
+    font-weight: inherit;
+    font-family: inherit;
+    text-decoration: none;
+}
+
+
+
+.cta-section {
+    background: #1c1c1c;
+    position: relative;
+    margin: 100px 0;
+    
+}
+
+
+
+.cta-section .btn-danger {
+    transition: 0.3s ease;
+}
+
+.cta-section .btn-danger:hover {
+    transform: translateY(-3px);
+}
+
+
+#featureList {
+    border-right: 2px solid #ddd;
+   
+}
+.indicator {
+    position: absolute;
+    left: -2px;
+    width: 4px;
+    background: #000;
+    transition: all 0.3s ease;
+}
+.pricing-section{
+    display: none;
+}
+.active-section{
+    display: block;
+}
+.card{
+    border-radius: 10px;
+
+}
+.btn-toggle.active{
+    background: #dc3545;
+    color: white;
+}
+
+
+/*-----price-----*/
+
+.nav-pills .nav-link {
+    border: 2px solid #dc3545;
+    color: #dc3545;
+    border-radius: 0;
+    padding: 10px 40px;
+    font-weight: 600;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #dc3545 !important;
+    color: #fff !important;
+}
+
+.nav-pills {
+    border: 2px solid #dc3545;
+    display: inline-flex;
+}
+
+.nav-pills .nav-item:first-child .nav-link {
+    border-right: none;
+}
+
+
+
+
+
+.scroll-card{
+    background-color: grey;
+    color: #fff;
+    box-shadow: 0 10px 40px grey;
+    padding: 3rem;
+    max-width: 700px;
+    position: sticky;
+}
+
+.sc-card-rotate1{
+    transform:rotate(-2deg);
+}
+.sc-card-rotate2{
+    transform:rotate(2deg);
+}
+.scrollingcon{
+    position: relative;
+   
+    height: 400px;
+    
+}
+.scroll-card:nth-child(1){
+    top: 10px;
+}
+.scroll-card:nth-child(2){
+    top: 10px;
+}
+.scroll-card:nth-child(3){
+    top: 10px;
+}
+.scroll-card:nth-child(4){
+    top: 10px;
+}
+
+
+
+.backcard{
+    background-color: #AEA7BF;
+    
+ 
+    
+
+}
+.pop-cards{
+      background-color: #AEA7BF;
+      color: #fff;
+      padding: 3rem;
+      max-width: 750px;
+
+  
+      
+}
+.backcard:hover{
+     transform: rotate(-6deg);
+     
+    
+}
+.pop-cards:hover{
+    transform: rotate(6deg);
+
+}
+h4,h5,p{
+    color:#000;
+}
+
+
+.formareas a{
+    text-decoration: none;
+    color: black;
+}
